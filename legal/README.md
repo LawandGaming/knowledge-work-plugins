@@ -129,6 +129,15 @@ Generate a response from your configured templates for common inquiry types.
 
 Supported inquiry types include: data subject request, discovery hold, vendor question, NDA request, and custom categories you define.
 
+
+## GPT Project Prompt Variants
+
+If you are using a GPT project workflow where users upload documents directly in chat (instead of agentic connector retrieval), see:
+
+- `legal/gpt-project-prompts/`
+
+These prompt variants mirror the command set and are adapted for uploaded-materials-first operation.
+
 ## Skills
 
 | Skill | Description |
@@ -214,6 +223,13 @@ legal/
 ├── .mcp.json
 ├── README.md
 ├── commands/
+│   ├── review-contract.md
+│   ├── triage-nda.md
+│   ├── vendor-check.md
+│   ├── brief.md
+│   └── respond.md
+├── gpt-project-prompts/
+│   ├── README.md
 │   ├── review-contract.md
 │   ├── triage-nda.md
 │   ├── vendor-check.md
